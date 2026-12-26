@@ -87,19 +87,21 @@ Here are some projects from my development journey.
 
 ## 📊 GitHub Statistics
 
+
 <div align="center">
 
-<img
-  width="49%"
-  src="https://github-stats-extended.vercel.app/api?username=DeemzSaputraaa&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-/>
+<table>
+<tr>
+<td width="50%">
+<img src="https://github-stats-extended.vercel.app/api?username=DeemzSaputraaa&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="100%" />
+</td>
+<td width="50%">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DeemzSaputraaa&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
+</td>
+</tr>
+</table>
 
-<img
-  width="49%"
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=DeemzSaputraaa&layout=compact&theme=tokyonight&hide_border=true"
-/>
-
-<br/><br/>
+<br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=DeemzSaputraaa&theme=tokyonight&hide_border=true" />
 
