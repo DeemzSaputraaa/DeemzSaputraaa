@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:1E3A8A,100:2563EB&text=DEEMZ%20SAPUTRA&fontColor=FFFFFF&fontSize=48&fontAlignY=45&desc=FULL%20STACK%20DEVELOPER&descSize=16&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:1E3A8A,100:2563EB&text=DIMAS%20EDWIN%20SAPUTRA&fontColor=FFFFFF&fontSize=48&fontAlignY=45&desc=FULL%20STACK%20DEVELOPER&descSize=16&descAlignY=65&animation=fadeIn" width="100%" />
 
 <br/>
 
@@ -15,7 +15,7 @@
 
 <br/>
 
-**Hello, I'm Deemz! 👋**
+**Hello, I'm Dimas Edwin Saputra! 👋**
 
 *Software Developer | Full Stack Developer | Technology Enthusiast*
 
